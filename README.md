@@ -23,44 +23,6 @@ A social internship project that provides an AI-powered waste classification and
 - **Styling**: CSS3 with custom design system
 - **Build Tool**: Vite
 
-## 📦 Installation
-
-### Prerequisites
-- Node.js 16+
-- npm or yarn
-
-### Steps
-
-1. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-2. **Start development server**
-   ```bash
-   npm run dev
-   ```
-
-3. **Build for production**
-   ```bash
-   npm run build
-   ```
-   This produces a static `dist/` folder ready to deploy anywhere.
-
-## 🚀 Deploying it (for your submission link)
-
-This is a Vite + React app, so unlike a plain static site it needs a **build step** before it can be hosted.
-
-**Option A — Netlify (drag-and-drop, no account needed for a quick demo):**
-1. Run `npm install && npm run build` locally
-2. Go to https://app.netlify.com/drop
-3. Drag the generated `dist/` folder onto the page — you get a live URL instantly
-
-**Option B — Netlify / Vercel via GitHub (recommended for ongoing work):**
-1. Push this project to a GitHub repo
-2. Import it on https://app.netlify.com or https://vercel.com
-3. Build command: `npm run build` — Publish/output directory: `dist`
-4. Deploy — you get a live URL that auto-updates on every push
 
 ## 📱 How to Use
 
@@ -153,41 +115,6 @@ The app follows the standard waste management hierarchy:
    - Proper disposal for hazardous waste
    - Landfill as final option
 
-## 🔧 Customization
 
-### Add More Waste Items
-Edit `src/utils/wasteDatabase.ts` and add new object classifications to the `wasteDatabase` object. If the object might be returned by MobileNet under a different label name (e.g. "water bottle" vs. your key "plastic bottle"), add it to the `ALIASES` map in the same file so it actually gets matched.
-
-### Adjust Eco Points
-Modify `src/services/ecoPointsEngine.ts` to change point values and badge thresholds.
-
-### Change Color Scheme
-Update CSS variables in `src/styles/App.css`:
-```css
-:root {
-  --primary-color: #27ae60;
-  --secondary-color: #2ecc71;
-  --accent-color: #f39c12;
-  /* ... */
-}
-```
-
-## 🚀 Future Enhancements
-
-- [ ] Backend API integration for data persistence
-- [ ] User authentication system
-- [ ] Social features (share achievements, community leaderboard)
-- [ ] Advanced analytics and reports
-- [ ] Mobile app version
-- [ ] Offline support with service workers
-- [ ] Multi-language support
-- [ ] AR visualization for waste items
-- [ ] Integration with local recycling facilities
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
----
 
 **Made with 🌍 for a sustainable future**
